@@ -273,7 +273,7 @@ public class HotelReservationSystem {
             i--;
         }
 
-        System.out.println("Thank You For Using Hotel Reservation System.....");
+        System.out.println("\nThank You For Using Hotel Reservation System.....");
 
     }
 }
